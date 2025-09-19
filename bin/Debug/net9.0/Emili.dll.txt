@@ -1,0 +1,5 @@
+Emili.ApiTest.CreatePost_ReturnsValidResponse
+Emili.PostsCrudTests.CreatePost_ShouldReturn201
+Emili.PostsCrudTests.DeletePost_ShouldReturnDeletedFlag
+Emili.PostsCrudTests.ReadPost_ShouldReturnCorrectData
+Emili.PostsCrudTests.UpdatePost_ShouldReturnUpdatedData
